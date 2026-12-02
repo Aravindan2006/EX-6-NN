@@ -73,6 +73,7 @@ plt.show()
 
 <img width="905" height="587" alt="image" src="https://github.com/user-attachments/assets/135d36d2-1d34-40ae-ab3b-a7784ba9c5b9" />
 
+<img width="553" height="261" alt="image" src="https://github.com/user-attachments/assets/938c104d-1308-4d67-a225-27cbe3f355bd" />
 
 <H3>Results:</H3>
 Thus, an ANN with MLP is constructed and trained to predict the heart attack using python.
